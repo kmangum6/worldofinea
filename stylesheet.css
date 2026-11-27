@@ -470,6 +470,122 @@ body {
     margin: 0;
     font-weight: 600;
 }
+
+.map-scroll {
+    overflow-x: auto;
+    padding: 40px 32px;
+}
+
+.map-wrap {
+    position: relative;      
+    min-width: 900px;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.map-wrap svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: grab;            
+    touch-action: none;
+    outline: 3px solid #5a4a32;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);      
+}
+
+.map-wrap svg:active { 
+    cursor: grabbing; 
+}   
+
+.region {
+    fill: transparent;
+    stroke: transparent;
+    cursor: pointer;
+    transition: fill 0.15s, stroke 0.15s;
+}
+
+.region:hover, .region:focus {
+    fill: rgba(255, 255, 255, 0.25);
+    stroke: #ffffff;
+    stroke-width: 3;
+    outline: none;
+}
+
+.map-tip {
+    position: absolute;
+    max-width: 240px;
+    background: var(--white);
+    color: var(--darkgray);
+    border: 1px solid var(--litegray);
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 15px;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.map-controls {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 5;
+}
+.map-controls button {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.marker { 
+    cursor: help; 
+}
+.marker-hit { 
+    fill: transparent; 
+}
+.marker-dot {
+    fill: #c0392b;
+    stroke: #fff;
+    stroke-width: 1.5;
+}
+.marker text {
+    font-size: 14px;
+    fill: #fff;
+    stroke: #000;
+    stroke-width: 3px;
+    paint-order: stroke;
+    font-family: inherit;
+    pointer-events: none;   
+}
+.marker:hover .marker-dot { 
+    fill: #e67e22; 
+}
+
+.area-shape {
+    fill: rgba(255, 255, 255, 0.12);
+    stroke: #fff;
+    stroke-width: 2;
+    stroke-dasharray: 6 4;
+    vector-effect: non-scaling-stroke;   
+    transition: fill 0.15s;
+}
+.marker.area:hover .area-shape { 
+    fill: rgba(255, 200, 80, 0.35); 
+}
+
+.area-label {
+    font-size: 14px;
+    text-anchor: middle;
+    fill: #fff;
+    stroke: #000;
+    stroke-width: 3px;
+    paint-order: stroke;
+    font-family: inherit;
+    pointer-events: none;
+}
  
 .footer {
     background: var(--darkgray);
@@ -489,7 +605,7 @@ body {
     flex-wrap: wrap;
     gap: 20px;
 }
- 
+
 .footer a:hover {
     color: var(--forest);
 }

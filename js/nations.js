@@ -1,10 +1,10 @@
-const CENTER = [ "#aleriassi", "#azaldin", "#ciarza", "#deridia", "#drezhe", "#hadus", "#homeland", "#kaeralle", "#lasil", "#maresh", "#phelhar", "#saarden", "#desertedwastes", "#wyld", "#zathea"];
+const CENTER = [ "#aleriassi", "#azaldin", "#ciarza", "#deridia", "#drezhe", "#hadus", "#homeland", "#kaeralle", "#lasil", "#maresh", "#phelhar", "#saarden", "#wastes", "#wyld", "#zathea"];
  
 const FEATURES = [
     {
         id: "aleriassi",
         title: "The Scholarship of Aleriassi",
-        text: "Summary",
+        text: "Originally one of the Amorone nations, but since become home to a wide variety of scholars from many different cultures.",
         body: "Details",
         button: { label: "Full Nation Doc", href: "[GOOGLE LINK HERE]" },
         tone: "b",
@@ -104,13 +104,21 @@ const FEATURES = [
         tone: "a",
     },
     {
-        id: "desertedwastes",
-        title: "The Deserted Wastes of the Tehrux",
+        id: "sostalia",
+        title: "The Sostalian Empire",
         text: "Summary",
         body: "Details",
         button: { label: "Full Nation Doc", href: "[GOOGLE LINK HERE]" },
         tone: "b",
         reverse: true,
+    },
+    {
+        id: "wastes",
+        title: "The Deserted Wastes of the Tehrux",
+        text: "Summary",
+        body: "Details",
+        button: { label: "Full Nation Doc", href: "[GOOGLE LINK HERE]" },
+        tone: "a",
     },
     {
         id: "wyld",
@@ -118,7 +126,8 @@ const FEATURES = [
         text: "Summary",
         body: "Details",
         button: { label: "Full Nation Doc", href: "[GOOGLE LINK HERE]" },
-        tone: "a",
+        tone: "b",
+        reverse: true,
     },
     {
         id: "zathea",
@@ -126,8 +135,7 @@ const FEATURES = [
         text: "Summary",
         body: "Details",
         button: { label: "Full Nation Doc", href: "[GOOGLE LINK HERE]" },
-        tone: "b",
-        reverse: true,
+        tone: "a",
     },
 ];
  

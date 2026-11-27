@@ -102,6 +102,14 @@ const Journey = () => `
         </div><br>
     </section>`;
 
+const HexMap = () => `
+    <section class="overview" id="journey">
+        <div>
+            <h2>The Hex Map</h2>
+            <p>The Hex Map is used whenever you want to calculate where exactly your Downtime actions are going to be taking place. 
+        </div><br>
+    </section>`;
+
 document.getElementById("app").innerHTML = `
 ${Overview()}
 <div id="info" class="archive-grid">${DOWNTIME.map(DowntimeCard).join("")}</div>

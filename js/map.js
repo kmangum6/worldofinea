@@ -1,0 +1,436 @@
+const MAP_IMAGE = "pics/ineaworldmap.jpg";
+const MAP_WIDTH = 2048;
+const MAP_HEIGHT = 819;
+
+const TRACE_MODE = true;
+
+const REGIONS = [
+    {
+        id: "aleriassi",
+        name: "The Scholarship of Aleriassi",
+        info: "Details",
+        path: "M 238 126 L 242 147 L 253 171 L 254 179 L 271 172 L 305 190 L 328 189 L 329 174 L 310 166 L 320 153 L 315 139 L 290 116 L 288 97 L 268 121 Z",
+        link: "nations.html#aleriassi",
+    },
+    {
+        id: "azaldin",
+        name: "The Azaldin Empire",
+        info: "Details",
+        path: "M 834 209 L 848 190 L 865 209 L 855 225 L 847 238 L 842 263 L 853 281 L 858 317 L 873 345 L 896 374 L 894 398 L 891 409 L 877 413 L 878 438 L 867 464 L 854 482 L 802 486 L 759 497 L 743 526 L 712 531 L 672 519 L 653 506 L 635 500 L 591 522 L 570 526 L 510 516 L 487 519 L 460 505 L 403 504 L 369 494 L 367 463 L 373 427 L 377 412 L 372 393 L 372 364 L 396 336 L 457 328 L 476 300 L 507 317 L 521 344 L 579 337 L 604 320 L 676 319 L 736 300 L 762 267 L 794 265 L 806 235 L 792 220 Z",
+        link: "nations.html#azaldin",
+    },
+    {
+        id: "ciarza",
+        name: "Ciarza Dominance",
+        info: "Details",
+        path: "M 837 62 L 877 47 L 923 14 L 931 52 L 973 61 L 982 37 L 988 14 L 1003 13 L 1015 40 L 1039 32 L 1055 15 L 1076 15 L 1092 45 L 1070 68 L 1082 87 L 1103 87 L 1111 83 L 1143 80 L 1160 61 L 1165 56 L 1187 83 L 1185 111 L 1165 146 L 1138 194 L 1119 211 L 1087 204 L 1067 216 L 1045 237 L 1005 261 L 958 192 L 929 192 L 887 194 L 865 179 L 869 142 L 851 112 L 854 78 Z",
+        link: "nations.html#ciarza",
+    },
+    {
+        id: "deridia",
+        name: "The Kingdom of Deridia",
+        info: "Details",
+        path: "M 190 153 L 169 161 L 166 178 L 167 199 L 186 215 L 217 227 L 225 243 L 229 257 L 215 258 L 201 246 L 171 246 L 175 270 L 188 307 L 191 329 L 222 355 L 235 369 L 258 360 L 298 348 L 310 331 L 316 326 L 313 313 L 303 303 L 287 299 L 277 290 L 269 274 L 261 261 L 253 253 L 254 240 L 266 229 L 279 218 L 277 210 L 264 208 L 253 205 L 244 198 L 251 191 L 254 185 L 255 181 L 248 173 L 230 166 L 223 155 L 206 160 Z",
+        link: "nations.html#deridia",
+    },
+    {
+        id: "drezhe",
+        name: "Drezhe",
+        info: "Details",
+        path: "M 1005 262 L 1037 244 L 1061 230 L 1070 212 L 1099 209 L 1121 210 L 1121 233 L 1123 253 L 1116 269 L 1083 300 L 1067 329 L 1061 279 Z",
+        link: "nations.html#drezhe",
+    },
+    {
+        id: "hadus",
+        name: "The Old Hadus Empire",
+        info: "Details",
+        path: "M 262 354 L 288 351 L 304 338 L 310 328 L 321 328 L 336 337 L 349 350 L 367 366 L 374 375 L 378 396 L 374 414 L 373 432 L 376 451 L 365 467 L 364 485 L 377 495 L 401 508 L 439 512 L 453 510 L 465 507 L 480 521 L 499 525 L 508 520 L 515 516 L 529 530 L 537 551 L 528 562 L 510 566 L 509 585 L 483 590 L 465 582 L 458 571 L 419 561 L 389 556 L 350 546 L 341 513 L 326 490 L 346 467 L 351 445 L 337 428 L 313 429 L 303 448 L 292 464 L 277 468 L 248 489 L 217 501 L 190 517 L 175 533 L 154 525 L 132 519 L 132 496 L 145 476 L 159 457 L 175 461 L 211 476 L 226 471 L 219 455 L 220 433 L 229 415 L 239 394 L 258 391 L 273 372 L 274 364 Z",
+        link: "nations.html#hadus",
+    },
+    {
+        id: "homeland",
+        name: "The Dakrian Isle (aka Homeland)",
+        info: "Details",
+        path: "M 1593 224 L 1552 245 L 1559 264 L 1575 292 L 1553 310 L 1543 337 L 1529 353 L 1556 389 L 1581 377 L 1596 402 L 1592 426 L 1618 428 L 1620 416 L 1637 417 L 1635 400 L 1654 379 L 1676 380 L 1688 385 L 1700 413 L 1690 432 L 1685 449 L 1707 456 L 1717 451 L 1711 479 L 1699 507 L 1696 522 L 1712 527 L 1705 557 L 1701 593 L 1689 606 L 1674 604 L 1647 585 L 1635 580 L 1633 599 L 1642 626 L 1671 651 L 1687 664 L 1715 651 L 1729 635 L 1738 611 L 1771 567 L 1777 554 L 1766 527 L 1777 494 L 1784 461 L 1793 439 L 1782 418 L 1778 388 L 1784 367 L 1798 352 L 1803 331 L 1781 322 L 1784 301 L 1784 291 L 1777 278 L 1765 270 L 1765 259 L 1772 241 L 1775 216 L 1769 197 L 1763 194 L 1718 210 L 1713 241 L 1707 272 L 1698 301 L 1689 330 L 1680 346 L 1663 355 L 1628 352 L 1615 341 L 1621 311 L 1624 283 L 1614 260 L 1625 246 L 1602 228 Z",
+        link: "nations.html#homeland",
+    },
+    {
+        id: "kaeralle",
+        name: "The Republic of Kaeralle",
+        info: "Details",
+        path: "M 527 343 L 511 333 L 508 309 L 500 286 L 486 273 L 477 246 L 474 207 L 472 177 L 454 155 L 469 143 L 473 100 L 470 93 L 488 77 L 488 69 L 502 63 L 503 55 L 522 65 L 531 82 L 526 102 L 517 131 L 509 153 L 528 169 L 525 217 L 530 275 L 532 322 L 538 330 Z",
+        link: "nations.html#kaeralle",
+    },
+    {
+        id: "lasil",
+        name: "The Monastic Democracy of Lasil",
+        info: "Details",
+        path: "M 762 71 L 764 64 L 774 48 L 765 34 L 778 7 L 809 17 L 816 39 L 813 61 L 806 72 L 778 80 Z",
+        link: "nations.html#lasil",
+    },
+    {
+        id: "maresh",
+        name: "The Maresh Confederation",
+        info: "Details",
+        path: "M 635 74 L 674 72 L 670 47 L 709 39 L 720 16 L 741 36 L 728 64 L 742 85 L 759 78 L 812 72 L 836 67 L 851 103 L 860 131 L 868 157 L 860 184 L 840 201 L 830 210 L 809 169 L 786 171 L 768 190 L 748 196 L 735 171 L 719 154 L 681 130 L 657 153 L 636 166 L 616 184 L 597 169 L 591 156 L 641 123 Z",
+        link: "nations.html#maresh",
+    },
+    {
+        id: "outerisles",
+        name: "The Outer Isles",
+        info: "Details",
+        path: "M 1043 659 L 1104 668 L 1113 687 L 1108 716 L 1128 708 L 1127 687 L 1153 683 L 1172 679 L 1178 664 L 1194 653 L 1219 638 L 1231 626 L 1245 622 L 1263 630 L 1273 620 L 1263 612 L 1239 604 L 1209 599 L 1193 593 L 1223 568 L 1249 542 L 1272 521 L 1285 507 L 1309 504 L 1326 494 L 1326 479 L 1318 459 L 1306 439 L 1305 397 L 1334 371 L 1375 353 L 1411 337 L 1445 343 L 1459 340 L 1464 325 L 1484 308 L 1489 298 L 1494 288 L 1504 309 L 1510 329 L 1498 344 L 1476 360 L 1462 383 L 1449 383 L 1452 410 L 1455 438 L 1433 452 L 1431 436 L 1434 421 L 1407 413 L 1409 389 L 1387 397 L 1365 418 L 1339 442 L 1332 462 L 1360 475 L 1370 503 L 1378 534 L 1377 557 L 1351 609 L 1320 604 L 1302 631 L 1274 665 L 1246 661 L 1233 657 L 1212 675 L 1192 688 L 1205 729 L 1207 744 L 1222 771 L 1024 769 L 1020 762 L 992 762 L 988 769 L 952 768 L 940 751 L 942 726 L 950 703 L 957 692 L 992 714 L 1032 684 Z",
+        link: "nations.html#sostalia",
+    },
+    {
+        id: "phelhar",
+        name: "The Princedom of Phelhar",
+        info: "Details",
+        path: "M 534 88 L 529 65 L 563 53 L 565 39 L 589 43 L 622 45 L 632 55 L 636 71 L 640 88 L 609 108 L 584 114 L 553 115 Z",
+        link: "nations.html#phelhar",
+    },
+    {
+        id: "saarden",
+        name: "The Saarden Meritocracy",
+        info: "Details",
+        path: "M 315 99 L 333 116 L 333 134 L 340 144 L 350 151 L 361 146 L 391 152 L 424 160 L 422 151 L 402 146 L 405 128 L 402 117 L 385 110 L 376 99 L 375 83 L 359 80 L 347 90 Z",
+        link: "nations.html#saarden",
+    },
+    {
+        id: "sostalia",
+        name: "The Sostalian Empire",
+        info: "Details",
+        path: "M 848 194 L 865 212 L 849 243 L 847 262 L 850 278 L 869 286 L 885 304 L 900 315 L 880 347 L 897 367 L 894 377 L 894 407 L 912 444 L 914 477 L 946 484 L 937 555 L 942 572 L 988 590 L 1043 584 L 1153 568 L 1198 596 L 1266 527 L 1297 504 L 1324 498 L 1328 480 L 1310 445 L 1247 410 L 1219 390 L 1211 344 L 1209 322 L 1157 316 L 1147 335 L 1134 345 L 1113 366 L 1024 306 L 1005 262 L 976 238 L 965 204 L 957 193 L 888 187 L 861 174 Z",
+        link: "nations.html#sostalia",
+    },
+    {
+        id: "wastes",
+        name: "The Deserted Wastes of the Terhux",
+        info: "Details",
+        path: "M 370 363 L 399 333 L 458 324 L 471 302 L 487 277 L 479 249 L 474 219 L 469 192 L 472 175 L 461 162 L 452 149 L 441 154 L 422 156 L 411 158 L 391 153 L 369 148 L 356 146 L 345 155 L 332 143 L 318 158 L 332 173 L 328 190 L 310 192 L 271 173 L 255 182 L 247 191 L 247 200 L 278 211 L 280 224 L 266 227 L 258 238 L 255 250 L 264 267 L 271 281 L 291 300 L 310 312 L 317 324 Z",
+        link: "nations.html#wastes",
+    },
+    {
+        id: "wyld",
+        name: "The Jungles of Wyld",
+        info: "Details",
+        path: "M 922 10 L 904 33 L 877 50 L 870 77 L 867 103 L 860 123 L 889 144 L 940 170 L 961 153 L 964 113 L 978 92 L 988 72 L 981 51 L 950 58 L 930 48 Z",
+            link: "nations.html#wyld",
+    },
+    {
+        id: "zathea",
+        name: "The Zathean Rebellion",
+        info: "Details",
+        path: "M 1286 99 L 1278 123 L 1262 151 L 1251 157 L 1256 190 L 1282 216 L 1273 229 L 1233 269 L 1241 303 L 1255 337 L 1269 394 L 1290 391 L 1325 323 L 1350 277 L 1378 232 L 1400 195 L 1400 178 L 1449 134 Z",
+        link: "nations.html#zathea",
+    },
+];
+
+const LOCATIONS = [
+    {
+        name: "Crossroads",
+        info: "One of the key locations of trade in the world. Home to 10 factions that struggle for economic dominance over eachother.",
+        path: "M 667 108 L 667 119 L 677 124 L 687 118 L 689 109 L 679 102 Z",
+        minZoom: 2,
+    },
+    {
+        name: "Deridus",
+        info: "Pronounced: deh-RIHD-us. The capital city of the kingdom of Deridia, and one of the largest cities in the world. It sits on a cultural line between the Amorone, the Morosus, and the Ruoatath.",
+        path: "M 205 260 L 197 269 L 200 283 L 211 292 L 233 290 L 241 278 L 240 269 L 231 259 L 221 258 Z",
+        minZoom: 2,
+    },
+    {
+        name: "Dremmark",
+        info: "Pronounced: DREH-mark.This is the capital city of the nation of Drezhe, located on some of the only properly fertile land that the country boasts. Due to the common coastal disasters and lack of decent soil for crops, this city is often filled with refugees.",
+        path: "M 1055 307 L 1069 298 L 1077 305 L 1073 316 L 1061 324 L 1052 318 Z",
+        minZoom: 2,
+    },
+    {
+        name: "Heartseat",
+        info: "A city-state located in the small peninsula going into the Lake of the Goddess, in the heartland of Souza cultural territory. This is the seat of power for the Phoenix, the religious leader of the Cult of the Phoenix. The seat currently sits empty.",
+        path: "M 870 295 L 865 307 L 872 316 L 888 310 L 887 297 L 873 291 Z",
+        minZoom: 2,
+    },
+    {
+        name: "Home Tree",
+        info: "The central tree of the jungle. While it is called, &quot;Home Tree&quot;, there is no actual record of anyone living there.",
+        path: "M 904 86 L 908 101 L 914 106 L 921 105 L 925 91 L 922 84 Z",
+        minZoom: 4,
+    },
+    {
+        name: "Iaethorn",
+        info: "Pronounced: YAH-thorn. One of the most fortified cities on the fact of Inea, built with the ultimate purpose of surviving the natural disasters that plague the Strait.",
+        path: "M 586 65 L 578 69 L 577 74 L 583 83 L 592 79 L 596 70 L 589 65 Z",
+        minZoom: 2,
+    },
+    {
+        name: "The City (Jicoza)",
+        info: "Pronounced: jee-COH-zah (though usually just called &quot;The City&quot; by the locals, it at some point was given the name Jicoza by a Lasil cartographer, and the name has stuck for those outside of the Dominance. Home of the Oracle and his Augurs, the leadership of the Balance religion.",
+        path: "M 1058 77 L 1055 91 L 1056 98 L 1065 102 L 1072 101 L 1076 95 L 1075 84 L 1069 78 Z",
+        minZoom: 2,
+    },
+    { 
+        name: "Kaeralle", 
+        info: "Pronounced: KAY-rah-EHLL. This is one of the few actual cities that many Amorone will call home, sharing it with the Ruoatath that take it as a place to rest on their journey between the western and eastern continents.",
+        path: "M 501 151 L 491 159 L 498 167 L 508 165 L 510 157 Z", 
+        minZoom: 2, 
+    },
+    {
+        name: "Keers",
+        info: "Pronounced: KEYRZ. A small island swamp that contains some of the most deadily toxins and creature in Inea (save only Wyld). Claimed by the Ciarza Dominance, but typically filled with Qicca who are the only people able to survive such harsh environment.",
+        path: "M 1165 57 L 1154 65 L 1158 71 L 1168 73 L 1173 78 L 1173 89 L 1177 99 L 1185 108 L 1192 101 L 1187 88 L 1188 80 L 1171 61 Z",
+        minZoom: 4,
+    },
+    {
+        name: "Orren Vael",
+        info: "Pronounced: OH-ren VAYUHL. While the Eisak of Lasil do not call any particular place their capital, this grand city is often treated as such by outsiders seeking to trade or deal with them.",
+        path: "M 791 51 L 780 45 L 786 37 L 793 36 L 801 40 L 802 46 Z",
+        minZoom: 2,
+    },
+    {
+        name: "Traveler's Isle",
+        info: "A rather mysterious isle, generally unavailable to outside influence. The docs and outskirts of their primary city (also called Traveler's Isle) is the only place where people can visit to trade. No outsider is allowed within the walls of the city, and the isle is kept under careful guard.",
+        path: "M 641 589 L 628 594 L 622 610 L 621 627 L 643 652 L 660 636 L 673 651 L 697 641 L 704 625 L 697 621 L 676 623 L 669 604 L 675 590 L 662 587 Z",
+        minZoom: 2,
+    },
+];
+
+const WorldMap = () => `
+    <div class="map-scroll">
+        <div class="map-wrap" id="map-wrap">
+            <svg id="map-svg" viewBox="0 0 ${MAP_WIDTH} ${MAP_HEIGHT}" role="group" aria-label="Map of Inea">
+                <image href="${MAP_IMAGE}" width="${MAP_WIDTH}" height="${MAP_HEIGHT}"></image>
+                ${REGIONS.map(r => `
+                    <path class="region" id="region-${r.id}" data-id="${r.id}"
+                        d="${r.path}" tabindex="0" role="button" aria-label="${r.name}"></path>
+                `).join("")}
+                 <g id="markers">
+                    ${LOCATIONS.map((l, i) => l.path ? `
+                        <g class="marker area" data-i="${i}" data-x="${l.labelX ?? ""}" data-y="${l.labelY ?? ""}" data-min="${l.minZoom ?? 2}">
+                            <path class="area-shape" d="${l.path}"></path>
+                            <text class="area-label" x="0" y="0">${l.name}</text>
+                        </g>
+                    ` : `
+                        <g class="marker" data-i="${i}" data-x="${l.x}" data-y="${l.y}" data-min="${l.minZoom ?? 2}">
+                            <circle class="marker-hit" r="14"></circle>
+                            <circle class="marker-dot" r="5"></circle>
+                            <text x="10" y="4">${l.name}</text>
+                        </g>
+                    `).join("")}
+                </g>
+            </svg>
+            <div class="map-tip" id="map-tip" hidden></div>
+            <div class="map-controls">
+                <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+                <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+                <button type="button" id="zoom-reset" aria-label="Reset zoom">⟲</button>
+            </div>
+        </div>
+    </div>`;
+
+const Overview = () => `
+    <section class="overview" id="overview">
+        <div>
+            <h2>Overview</h2>
+            <p>This interactive map is here to give you a small bit of information about the world, locations, and various places that you could be from or that you could have heard about. These locations are not entirely static - different interactions between factions, players, and NPCs can make changes to the face of the map, make some locations accessible or inaccessible, or it could be wiped out entirely. Actions have consequences, after all.</p>
+            <p>If you hover over different elements on the map page, you'll be able to see the different nations highlighted. Various objects on the map will also be highlighted, allowing you to get a better idea of where different cities are located around the world. Clicking on a nation will bring you to it's nation information on the Inean Nation page, while clicking on a city or point of interest will bring you to the current events page for that region.</p>
+        </div>
+    </section>`;
+
+document.getElementById("app").innerHTML = `
+${Overview()}
+${WorldMap()}`;
+
+const wrap = document.getElementById("map-wrap");
+const tip = document.getElementById("map-tip");
+
+const mapSvg = document.getElementById("map-svg");
+const MAX_ZOOM = 8;
+let view = { x: 0, y: 0, w: MAP_WIDTH, h: MAP_HEIGHT };
+
+function applyView() {
+    view.x = Math.max(0, Math.min(view.x, MAP_WIDTH - view.w));
+    view.y = Math.max(0, Math.min(view.y, MAP_HEIGHT - view.h));
+    mapSvg.setAttribute("viewBox", `${view.x} ${view.y} ${view.w} ${view.h}`);
+    updateMarkers();
+}
+
+function updateMarkers() {
+    const zoom = MAP_WIDTH / view.w;
+    const unit = view.w / mapSvg.clientWidth;
+    document.querySelectorAll(".marker").forEach(m => {
+        m.style.display = zoom >= Number(m.dataset.min) ? "" : "none";
+        const target = m.classList.contains("area") ? m.querySelector("text") : m;
+        target.setAttribute("transform", `translate(${m.dataset.x} ${m.dataset.y}) scale(${unit})`);
+    });
+}
+window.addEventListener("resize", updateMarkers);
+
+function zoomAt(factor, clientX, clientY) {
+    const pt = mapSvg.createSVGPoint();
+    pt.x = clientX;
+    pt.y = clientY;
+    const p = pt.matrixTransform(mapSvg.getScreenCTM().inverse());
+
+    const newW = Math.min(MAP_WIDTH, Math.max(MAP_WIDTH / MAX_ZOOM, view.w * factor));
+    const scale = newW / view.w;
+    view.x = p.x - (p.x - view.x) * scale;
+    view.y = p.y - (p.y - view.y) * scale;
+    view.w = newW;
+    view.h = newW * MAP_HEIGHT / MAP_WIDTH;
+    applyView();
+}
+
+mapSvg.addEventListener("wheel", e => {
+    e.preventDefault();
+    zoomAt(e.deltaY < 0 ? 0.85 : 1 / 0.85, e.clientX, e.clientY);
+}, { passive: false });
+
+let drag = null;
+let justDragged = false;
+
+mapSvg.addEventListener("pointerdown", e => {
+    drag = { x: e.clientX, y: e.clientY, moved: false };
+});
+
+window.addEventListener("pointermove", e => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x;
+    const dy = e.clientY - drag.y;
+    if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+    drag.moved = true;
+    const rect = mapSvg.getBoundingClientRect();
+    view.x -= dx * (view.w / rect.width);
+    view.y -= dy * (view.h / rect.height);
+    drag.x = e.clientX;
+    drag.y = e.clientY;
+    applyView();
+});
+
+window.addEventListener("pointerup", () => {
+    if (drag && drag.moved) {
+        justDragged = true;
+        setTimeout(() => { justDragged = false; }, 0);
+    }
+    drag = null;
+});
+
+mapSvg.addEventListener("click", e => {
+    if (justDragged) e.stopImmediatePropagation();
+}, true);
+
+function zoomButton(factor) {
+    const r = mapSvg.getBoundingClientRect();
+    zoomAt(factor, r.left + r.width / 2, r.top + r.height / 2);
+}
+document.getElementById("zoom-in").addEventListener("click", () => zoomButton(0.7));
+document.getElementById("zoom-out").addEventListener("click", () => zoomButton(1 / 0.7));
+document.getElementById("zoom-reset").addEventListener("click", () => {
+    view = { x: 0, y: 0, w: MAP_WIDTH, h: MAP_HEIGHT };
+    applyView();
+});
+
+document.querySelectorAll(".marker.area").forEach(m => {
+        if (m.dataset.x !== "") return;           // you gave a labelX/labelY
+        const b = m.querySelector("path").getBBox();
+        m.dataset.x = b.x + b.width / 2;
+        m.dataset.y = b.y + b.height / 2;
+});
+
+updateMarkers();
+
+function showTip(region, x, y) {
+    tip.innerHTML = `<strong>${region.name}</strong><br>${region.info}`;
+    tip.style.left = x + "px";
+    tip.style.top = y + "px";
+    tip.hidden = false;
+}
+
+wrap.addEventListener("pointermove", e => {
+    const markerEl = e.target.closest(".marker");
+    const regionEl = e.target.closest(".region");
+    const item = markerEl
+        ? LOCATIONS[Number(markerEl.dataset.i)]
+        : regionEl && REGIONS.find(r => r.id === regionEl.dataset.id);
+    if (!item || drag?.moved) { tip.hidden = true; return; }
+    const box = wrap.getBoundingClientRect();
+    showTip(item, e.clientX - box.left + 12, e.clientY - box.top + 12);
+});
+
+wrap.addEventListener("pointerleave", () => { tip.hidden = true; });
+
+wrap.addEventListener("focusin", e => {
+    const el = e.target.closest(".region");
+    if (!el) return;
+    const region = REGIONS.find(r => r.id === el.dataset.id);
+    const box = el.getBoundingClientRect();
+    const wbox = wrap.getBoundingClientRect();
+    showTip(region, box.left - wbox.left + box.width / 2, box.top - wbox.top + box.height / 2);
+});
+
+wrap.addEventListener("focusout", () => { tip.hidden = true; });
+
+function goToRegion(el) {
+    const region = REGIONS.find(r => r.id === el.dataset.id);
+    if (region?.link) window.location.href = region.link;
+}
+
+wrap.addEventListener("click", e => {
+    if (TRACE_MODE) return;                 // don't navigate while tracing
+    const el = e.target.closest(".region");
+    if (el) goToRegion(el);
+});
+
+wrap.addEventListener("keydown", e => {
+    if (TRACE_MODE) return;
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const el = e.target.closest(".region");
+    if (!el) return;
+    e.preventDefault();
+    goToRegion(el);
+});
+
+function updateRegion(id, changes) {
+    const region = REGIONS.find(r => r.id === id);
+    if (!region) return;
+    Object.assign(region, changes);
+    const el = document.getElementById(`region-${id}`);
+    if (changes.color) el.style.fill = changes.color;
+    if (changes.path) el.setAttribute("d", changes.path);
+    if (changes.hidden !== undefined) el.style.display = changes.hidden ? "none" : "";
+}
+
+let points = [];
+
+if (TRACE_MODE) {
+    const svg = document.getElementById("map-svg");
+    const preview = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    preview.setAttribute("fill", "rgba(255,0,0,0.25)");
+    preview.setAttribute("stroke", "red");
+    preview.setAttribute("stroke-width", "2");
+    preview.style.pointerEvents = "none";
+    svg.appendChild(preview);
+
+    const pathString = () => points.length ? "M " + points.join(" L ") + " Z" : "";
+    const redraw = () => preview.setAttribute("d", pathString());
+
+    svg.addEventListener("click", e => {
+        const pt = svg.createSVGPoint();
+        pt.x = e.clientX;
+        pt.y = e.clientY;
+        const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+        points.push(`${Math.round(p.x)} ${Math.round(p.y)}`);
+        redraw();
+    });
+
+    window.addEventListener("keydown", e => {
+        if (e.key === "Backspace") { points.pop(); redraw(); }
+        if (e.key === "Enter") {
+            const d = pathString();
+            console.log(d);
+            navigator.clipboard?.writeText(d);
+            points = [];
+            redraw();
+        }
+    });
+}
