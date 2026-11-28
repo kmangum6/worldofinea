@@ -586,7 +586,14 @@ body {
     font-family: inherit;
     pointer-events: none;
 }
- 
+
+.map-tip h2 {
+    font-family: "Fredericka the Great", Georgia, serif;
+    font-size: 16px;
+    letter-spacing: 0.03em;
+    color: var(--darkforest);
+}
+
 .footer {
     background: var(--darkgray);
     color: var(--litegray);

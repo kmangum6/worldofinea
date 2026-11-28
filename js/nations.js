@@ -4,7 +4,7 @@ const FEATURES = [
     {
         id: "aleriassi",
         title: "The Scholarship of Aleriassi",
-        text: "Originally one of the Amorone nations, but since become home to a wide variety of scholars from many different cultures.",
+        text: "Known for one primary thing: The Great Library which also serves as the capital of the nation, the Aleriassi people and government all revolve around it. The entire system is based on the idea that knowledge is essential, and especially the fact that seeking after and collecting knowledge, relics, and artifacts is the goal of everyone who is present there. While originally this was a nation that served as a combination of Morosus and Amorone, it has since become a hub of knowledge for all cultures, even the Dakrian.</p><p>",
         body: "Details",
         button: { label: "Full Nation Doc", href: "[GOOGLE LINK HERE]" },
         tone: "b",
