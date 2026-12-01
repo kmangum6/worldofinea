@@ -4,7 +4,7 @@ const FEATURES = [
     {
         id: "inea",
         title: "What Kind of LARP is Inea?",
-        body: "Inea is a high fantasy adventure LARP. It's story-based, meaning that there is a focus on immersion and world-building, as well as the players navigating through the world in a way that they choose. A lot of emphasis is placed on the players, allowing them to build a story with our Story Team to help ensure that we're able to tell the version of the story that fits who is participating in it.</p><p>As you play, the world will shift and change around you. Whether it is the roleplay of the various factions that you can meet, or whether it is the actual mechanics of the world as you unlock some of the secret lore that exists - that remains to be seen based on the actions that you take.</p>",
+        body: "Inea is a high fantasy adventure LARP. It's story-based, meaning that there is a focus on immersion and world-building, as well as the players navigating through the world in a way that they choose. A lot of emphasis is placed on the players, allowing them to build a story with our Story Team to help ensure that we're able to tell the version of the tale that fits who is participating in it.</p><p>As you play, the world will shift and change around you. Whether it is the roleplay of the various factions that you can meet, or whether it is the actual mechanics of the world as you unlock some of the secret lore that exists - that remains to be seen based on the actions that you take.</p>",
         image: "pics/amorone1.jpg",
         alt: "Ginger man standing with two swords.",
         tone: "b",
@@ -13,7 +13,7 @@ const FEATURES = [
     {
         id: "magic",
         title: "How Does Magic Work?",
-        body: "Magic = Chaos in Inea. For most people, that means magic is almost treated as a pest. From the minor effects like random color changes or sparkling in the air, to dramatic things like magical storms and surges - for the majority of Inea, magic is a force that you hope to avoid more than one you try to tame. In fact, common people cannot tame magic at all, no matter how hard they try. It is simply beyond them entirely.</p><p>There are a few things that are commonly known about magic however: it is drawn to things with particularly complicated structures (particularly mechanical things) and it is drawn to strong emotional reactions. In either of these situations you are more likely to see magic suddenly spring up, offering benefits or causing problems as the case may be.",
+        body: "Magic = Chaos in Inea. For most people, that means magic is almost treated as a pest. From the minor effects like random color changes or sparkling in the air, to dramatic things like magical storms and surges - for the majority of Inea magic is a force that you hope to avoid more than one you try to tame. In fact, common people cannot tame magic at all no matter how hard they try. It is simply beyond them.</p><p>There are a few things that are commonly known about magic: it is drawn to things with particularly complicated structures (particularly mechanical things) and it is drawn to strong emotional reactions. In either of these situations you are more likely to see magic suddenly spring up, offering benefits or causing problems as the case may be.",
         image: "pics/discovery2.jpg",
         alt: "Three people sitting around giant log.",
         tone: "a",
@@ -21,7 +21,7 @@ const FEATURES = [
     {
         id: "anathema",
         title: "What is an Anathema?",
-        body: "Why, you are an Anathema, dear player!</p><p>To explain a bit further, anathema are those who are able to control magic despite it's naturally chaotic nature. For this reason, anathema are both loved and hated all of the face of the world, and varying wildly depending on the culture or nation that you find yourself in.</p><p>Unfortunately, that power comes with a large amount of danger. Anathema are unable to stay in one location for long due to horrors: creatures from some kind of other world that appear wherever an anathema is present. The longer that you stay in one place, the more dangerous the horrors appear and the more deadily the situation becomes. Most anathema spend the rest of their lives on the run from horrors and from the cultures who particularly hate and wish to destroy them - each for their own reasons. It is a large part of the reason that characters in this game keep moving.",
+        body: "Why, you are an Anathema, dear player!</p><p>To explain a bit further, anathema are those who are able to control magic despite it's naturally chaotic nature. For this reason, anathema are both loved and hated all over the face of the world, and varying wildly depending on the culture or nation that you find yourself in.</p><p>Unfortunately, that power comes with a large amount of danger. Anathema are unable to stay in one location for long due to horrors: creatures from another world that appear wherever an anathema is present. The longer that you stay in one place, the more dangerous the horrors appear and the more deadily the situation becomes. Most anathema spend the rest of their lives on the run from horrors and from the cultures who particularly hate and wish to destroy them - each for their own reasons. It is a large part of the reason that characters in this game keep moving.",
         image: "pics/extra5.jpg",
         alt: "Man in armor sitting in river.",
         tone: "b",
@@ -50,7 +50,7 @@ const Overview = () => `
     <section class="overview" id="overview">
         <div>
             <h2>OVERVIEW</h2>
-            <p>As you get started with Inea you'll find that there is a lot of lore you'll see that is there for you to dig through. This section is dedicated to helping to answer some of the initial questions you may have as you start to dig through all of the lore, details, rules, cultures, and ideas that Inea presents.</p>
+            <p>As you get started with Inea you'll find that there is a lot of lore you'll see that is there for you to dig through. This section is dedicated to helping to answer some of the initial questions you may have as you start to dig through all of the details, rules, cultures, and ideas that Inea presents.</p>
             <p>This section is specifically to help narrow down exactly what you should know going into the LARP. These are universal things, lore that effectively everyone should have interacted with and things that can ultimately change the way that your character is built and the way you engage with the roleplay and the gameplay of the story. While you don't necessarily need to know everything about your character to get started - you should at least know the things on this page.</p>
             <p>If you get too overwhelmed, don't worry. Take everything one step at a time and remember that you can reach out whenever you need and for whatever reason, and our staff will be glad to help and answer questions.</p>
         </div>
