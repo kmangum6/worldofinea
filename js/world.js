@@ -22,7 +22,7 @@ const FEATURES = [
         id: "anathema",
         title: "What is an Anathema?",
         body: "Why, you are an Anathema, dear player!</p><p>To explain a bit further, anathema are those who are able to control magic despite it's naturally chaotic nature. For this reason, anathema are both loved and hated all over the face of the world, and varying wildly depending on the culture or nation that you find yourself in.</p><p>Unfortunately, that power comes with a large amount of danger. Anathema are unable to stay in one location for long due to horrors: creatures from another world that appear wherever an anathema is present. The longer that you stay in one place, the more dangerous the horrors appear and the more deadily the situation becomes. Most anathema spend the rest of their lives on the run from horrors and from the cultures who particularly hate and wish to destroy them - each for their own reasons. It is a large part of the reason that characters in this game keep moving.",
-        image: "pics/extra5.jpg",
+        image: "pics/extra3.jpg",
         alt: "Man in armor sitting in river.",
         tone: "b",
         reverse: true,
