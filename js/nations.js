@@ -4,8 +4,8 @@ const FEATURES = [
     {
         id: "aleriassi",
         title: "The Scholarship of Aleriassi",
-        text: "One of the primary centers of knowledge in the western continent.",
-        body: "Known for one primary thing: The Great Library which also serves as the capital of the nation, the Aleriassi people and government all revolve around it. The entire system is based on the idea that knowledge is essential, and especially the fact that seeking after and collecting knowledge, relics, and artifacts is the goal of everyone who is present there. While originally this was a nation that served as a combination of Morosus and Amorone, it has since become a hub of knowledge for all cultures, even the Dakrian.</p><p>For the most part, even in the wars that have happened in the past between the Jicos Empire and the Hadus Empire - and the wars that have happened since between Deridia and Hadus, the people of Aleriassi have mostly remained neutral and have been treated as a third party - separate from either side of the conflict. Having their knowledge is often essential, and so neither side wishes to cause problems for them enough that the lose access to that knowledge.",
+        text: "Summary",
+        body: "Details",
         button: { label: "Doc Coming Soon", href: "[GOOGLE LINK HERE]" },
         tone: "b",
         reverse: true,
@@ -13,7 +13,7 @@ const FEATURES = [
     {
         id: "azaldin",
         title: "The Azaldin Empire",
-        text: "Home of the 15th Phoenix and a central point of Souzan culture and politics, the Azaldin Empire is one of the strongest nations on the eastern continent currently. With it's recent war with the Sostalian Empire finally coming to a close around a decade ago, the Azaldin Empire has flourished under the rule of it's Phoenix, the great Lady Hesperis. Though she is still young, only a mere fifteen years old, with the help of the five families who lead alongside her, she has done much to make it so that the Empire flourishes.</p><p>",
+        text: "Summary",
         body: "Details",
         button: { label: "Doc Coming Soon", href: "[GOOGLE LINK HERE]" },
         tone: "a",
