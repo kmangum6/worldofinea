@@ -138,7 +138,7 @@ const LOCATIONS = [
         name: "Adventurer's Crossing",
         info: "This outpost town is part of the Sostalia Empire on the Outer Isles, called the Adventurer's Crossing due to the large amount of explorers that make their way here to venture out into the Outer Islands from there. This is often the first stop for people wishing to trade with the Dakrian, or for Dakrians first venturing into the &quot;civilized&quot; western lands.",
         path: "M 1037 418 L 1046 420 L 1049 423 L 1050 430 L 1047 433 L 1042 436 L 1034 435 L 1028 433 L 1028 424 L 1032 417 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Azaldin",
@@ -150,19 +150,19 @@ const LOCATIONS = [
         name: "Cadaesium",
         info: "The primary city of commerce in the Hadus Empire, known for maintaining most of the monetary power of the empire and providing much of the work for the people there. This is also home to the Grand Colluseum - a gladiator pit where aspiring champions come to test their skills.",
         path: "M 346 406 L 350 413 L 347 421 L 345 423 L 336 425 L 331 423 L 331 416 L 331 409 L 338 404 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Caeredan",
         info: "Also known as &quot;The City On Top Of The World&quot;. This is one of the primary ports between Deridia, the rest of the western continent, and Lasil. Many thrill seekers looking to make the attempt to explore or get past the leviathan waters spend much of their time and energy.",
         path: "M 184 162 L 190 167 L 199 168 L 207 165 L 209 160 L 207 153 L 203 146 L 195 141 L 188 146 L 182 155 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Coreseek",
         info: "The great mining town - once a stalwart part of the Hadus Empire but taken by the Azaldin Empire in the recent war with Hadus of 976 (1026 by the Souzan calendar). This city is entirely built into the mountainside, and while it is likely centuries old with maze-like caverns stretching from it through a great deal of the western mountains, most of it is from eons long past and has not been fully explored. It is now under the rule of the Porta family.",
         path: "M 419 455 L 425 473 L 438 474 L 443 465 L 442 454 L 434 450 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Crossroads",
@@ -192,7 +192,7 @@ const LOCATIONS = [
         name: "Eastbridge",
         info: "The eastern half of the twin cities of East and West Bridge, these create a ferry-bridge between the east and west continents, primarily useful to the citizens of the Azaldin Empire to allow them to avoid using the Strait, and also to give them a foothold in the world's economy. This is ruled primarily by the Marizan family of Azaldin.",
         path: "M 572 343 L 586 345 L 591 338 L 588 332 L 577 332 L 570 337 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Fangmoor",
@@ -204,7 +204,7 @@ const LOCATIONS = [
         name: "Ferrum",
         info: "Once a small fort town that has built itself into a large castle complex during the last 5 years of the war between Hadus and Deridia, this is one of the greater strongholds of Hadus' military complex and home of the emperor, Tidus II.",
         path: "M 284 362 L 297 373 L 307 370 L 318 359 L 316 352 L 310 345 L 302 345 L 288 354 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Flaming Crest",
@@ -222,7 +222,7 @@ const LOCATIONS = [
         name: "Fortuna",
         info: "A massive Deridian fortress built over the course of the war with Hadus that has formed its own military town structure. Known for housing much of the Deridian might in the Deridia-Hadus war and seen as a key location where soldiers and warriors seeking their fortune go to join the war on Deridia's side.",
         path: "M 267 327 L 279 335 L 278 342 L 269 348 L 262 351 L 254 346 L 250 343 L 254 331 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "The Golden Lake",
@@ -246,7 +246,7 @@ const LOCATIONS = [
         name: "Home Tree",
         info: "A massive central tree that sits almost three miles in width. While the people of Wyld do not live there, they will often gather beneath its branches and they call it the Home Tree to honor it as the largest on the continent, and generally assumed to be the largest in the world. It is considered sacred to followers of the Mother Tree religion.",
         path: "M 904 86 L 908 101 L 914 106 L 921 105 L 925 91 L 922 84 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Iaethorn",
@@ -276,7 +276,7 @@ const LOCATIONS = [
         name: "Keers",
         info: "Pronounced: KEYRZ. A small island swamp that contains some of the most deadily toxins and creatures in Inea (save only Wyld). Claimed by the Ciarza Dominance, but typically filled with Qicca who are the only people able to survive such harsh environment.",
         path: "M 1167 55 L 1154 66 L 1155 71 L 1165 73 L 1171 76 L 1175 82 L 1173 86 L 1175 97 L 1181 103 L 1188 97 L 1187 82 L 1188 79 L 1182 76 L 1176 67 L 1172 56 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Orren Vael",
@@ -306,13 +306,13 @@ const LOCATIONS = [
         name: "The Shadow Lake",
         info: "The smaller twin of the Golden Lake beside it - this is a lake made almost entirely of some kind of dark mist. Anyone who attempts to enter the lake vanishes, never to be seen again. While some Tehrux claim that they have been inside the Shadow Lake and returned, no study has ever successfuly found someone able to do so.",
         path: "M 423 258 L 416 262 L 409 265 L 410 274 L 414 287 L 423 284 L 430 274 L 431 263 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Southbend",
         info: "The southernmost part of the continent, ruled by the Kerazhan family of the Azaldin Empire. This is the primary stop for merchants going from Hadus to Sostalia, and so it is a relatively well off port town. This is also one of the few places to find ferries to the Traveler's Isle, making it a place for some of those attempting to break their way onto the isle.",
         path: "M 761 474 L 755 480 L 757 487 L 764 488 L 771 486 L 770 479 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     { 
         name: "Verdance",
@@ -324,13 +324,13 @@ const LOCATIONS = [
         name: "Vigilium",
         info: "Mostly an old ruin of a city now, a few people still consider Vigilium to be their home. What was once a great city and a military marvel of the Hadus Empire was wiped out in the wars between the Azaldin and Hadus Empires many decades ago. The city never truly recovered, though there are still a few towns and people who call it home. Now it is mostly a site of archaeology.",
         path: "M 488 553 L 476 561 L 477 569 L 488 574 L 497 576 L 507 571 L 514 565 L 508 556 L 497 551 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
     {
         name: "Westbridge",
         info: "The western half of the twin cities of East and West Bridge, these create a ferry-bridge between the east and west continents, primarily useful to the citizens of the Azaldin Empire to allow them to avoid using the Strait, and also to give them a foothold in the world's economy. This is ruled primarily by the Oljudane family of Azaldin.",
         path: "M 526 368 L 536 366 L 541 361 L 539 355 L 530 351 L 523 352 L 518 357 L 519 366 Z",
-        minZoom: 4,
+        minZoom: 2,
     },
 ];
 
@@ -489,7 +489,7 @@ function showTip(region, x, y) {
 
     if (x + w > wrap.clientWidth - pad) x = Math.max(pad, x - w - 24);
     if (y + h > wrap.clientHeight - pad) y = Math.max(pad, y - h - 24);
-    
+
     tip.style.left = x + "px";
     tip.style.top = y + "px";
 }
