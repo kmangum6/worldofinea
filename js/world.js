@@ -56,7 +56,7 @@ const Overview = () => `
         </div>
     </section><br><br>`;
  
-const Feature = ({ id, title, body, reverse, tone }) => `
+const Feature = ({ id, title, body, reverse, tone, image, alt }) => `
     <section ${id ? `id="${id}"` : ""} class="${reverse ? "band" : ""}">
         <div class="row ${reverse ? "alt" : ""}">
             <div>
