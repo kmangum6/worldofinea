@@ -480,10 +480,18 @@ document.querySelectorAll(".marker.area").forEach(m => {
 updateMarkers();
 
 function showTip(region, x, y) {
-    tip.innerHTML = `<h2 class=tip-text>${region.name}</h2><br>${region.info}`;
+    tip.innerHTML = `<h2 class=tip-text>${region.name}</h2>${region.info}`;
+    tip.hidden = false;
+
+    const w = tip.offsetWidth;
+    const h = tip.offsetHeight;
+    const pad = 8;
+
+    if (x + w > wrap.clientWidth - pad) x = Math.max(pad, x - w - 24);
+    if (y + h > wrap.clientHeight - pad) y = Math.max(pad, y - h - 24);
+    
     tip.style.left = x + "px";
     tip.style.top = y + "px";
-    tip.hidden = false;
 }
 
 wrap.addEventListener("pointermove", e => {
