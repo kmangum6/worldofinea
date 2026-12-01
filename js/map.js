@@ -2,7 +2,7 @@ const MAP_IMAGE = "pics/ineaworldmap.jpg";
 const MAP_WIDTH = 2048;
 const MAP_HEIGHT = 819;
 
-const TRACE_MODE = true;
+const TRACE_MODE = false;
 
 const REGIONS = [
     {
@@ -160,7 +160,7 @@ const LOCATIONS = [
     },
     {
         name: "Coreseek",
-        info: "The great mining town - once a stalwart part of the Hadus Empire but taken by the Azaldin Empire in the recent war with Hadus of 976 (1026 by the Souzan calendar). This city is entirely built into the mountainside, and while it is likely centuries old with maze-like caverns stretching from it through a great deal of the western mountains, most of it is from eons long past and has not been fully explored. It is now under the rule of the Porta family.",
+        info: "The great mining town - once a stalwart part of the Hadus Empire but taken by the Azaldin Empire in the recent war with Hadus. This city is entirely built into the mountainside, and while it is likely centuries old with maze-like caverns stretching from it through a great deal of the western mountains, most of it is from eons long past and has not been fully explored. It is now under the rule of the Porta family.",
         path: "M 419 455 L 425 473 L 438 474 L 443 465 L 442 454 L 434 450 Z",
         minZoom: 1.2,
     },
