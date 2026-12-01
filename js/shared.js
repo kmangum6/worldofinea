@@ -2,6 +2,7 @@ const LINKS = [
     {
         label: "World",
         children: [
+            { label: "What is Inea?", href: "world.html" }, 
             { label: "World Map", href: "map.html" },
             { label: "Cultures", href: "cultures.html" },
             { label: "Nations", href: "nations.html" },
