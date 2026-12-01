@@ -65,9 +65,17 @@ body {
     padding: 14px 18px;
     cursor: pointer;
 }
+
+.drawer .dropdown-toggle {
+    background: var(--medgray);
+}
+
+.drawer .dropdown-toggle:hover {
+    background: var(----darkforest);
+}
  
 .dropdown-toggle:hover {
-    background: var(--forest);
+    background: var(--darkforest);
 }
  
 .dropdown-menu {
