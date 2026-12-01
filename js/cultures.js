@@ -103,8 +103,8 @@ const FEATURES = [
         body: "(Pronounced teh-ROO-ks) The Tehrux are insane - pure and simple. How this insanity manifests can be different for each Tehrux, but of all of the cultures this one is the most varied in costume, behavior, and mannerisms. Most Tehrux have their own culture entirely from the others, with their own preferences and expectations of others. The one thing that they have in common is that their expectations of the world and of other people is never what you could call “standard” or “normal”, and it very very rarely makes any sense.</p><p>The one thing that all Tehrux have in common is where they come from - the Deserted Wastes. Anyone, of any culture, that travels to the heart of the wastes and stays for long ends up slowly going insane and becoming a Tehrux themself. Whether Tehrux are born or simply made is, quite frankly, unknown. Even by the Tehrux themselves. However, one thing that has been noted is the Tehrux commonality towards being an Anathema. Somehow, their ability to control magic often runs more true here than any other place.</p><p>Tehrux costume is chaotic, and meant to be something that is cobbled together from items that otherwise wouldn’t be used for clothing. Tehrux rarely stop moving long enough to really craft items, so much of their things are made in a way that is haphazard at best. They are also often known for combining the aspects of several different cultures in their costume, whatever feels most useful or practical at the time. ",
         button: { label: "Full Culture Doc", href: "docs/Terhux.pdf" },
         tone: "a",
-        image: "pics/extra1.jpg",
-        alt: "Man hiding amoung dead branches.",
+        image: "pics/terhux.jpg",
+        alt: "Man with bow and shawl.",
     },
 ];
 
