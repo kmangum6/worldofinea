@@ -513,7 +513,9 @@ body {
 
 .map-tip {
     position: absolute;
-    max-width: 240px;
+    width: max-content;          
+    min-width: 180px;            
+    max-width: min(480px, 90vw);
     background: var(--white);
     color: var(--darkgray);
     border: 1px solid var(--litegray);
@@ -589,7 +591,7 @@ body {
 
 .map-tip h2 {
     font-family: "Fredericka the Great", Georgia, serif;
-    font-size: 16px;
+    font-size: 12px;
     letter-spacing: 0.03em;
     color: var(--darkforest);
 }
