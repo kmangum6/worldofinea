@@ -21,8 +21,8 @@ const FEATURES = [
     {
         id: "ciarza",
         title: "Ciarza Dominance",
-        text: "Summary",
-        body: "Details",
+        text: "The High Seat of the Balance religion, and one of the largest collection of people with a deep hatred for and of anathema.",
+        body: "Generally just called &quot;The Dominance&quot; by anyoen who is actually from the country, Ciarza has a rich and long history. Originally it was the central point of the Jicos Empire, one that spanned over most of the eastern continent, but that changed when it was destroyed by a nearly mythological character called Qedjix the Wizard",
         button: { label: "Doc Coming Soon", href: "[GOOGLE LINK HERE]" },
         tone: "b",
         reverse: true,

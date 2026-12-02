@@ -37,12 +37,20 @@ const FEATURES = [
     },
     {
         id: "beyond",
-        title: "What Exisits Beyond These Lands?",
+        title: "What Exisits Beyond Inea/What is a Leviathan?",
         body: "Inea is small, as you can probably tell. It's roughly the size of Europe, so not too difficult to travel from one side of it to another if you're determined and capable. But I can hear the scientist in you cry, &quot;That doesn't make sense scientifically!&quot; Don't worry - we agree.</p><p>The actual planet that Inea exists on is likely far larger than the land mass that you see. However, no one has ever gotten into the deeper waters of Inea and lived. This is because of creatures known as Leviathan - massive city-sized monstrosities that live in the deep waters around the two continents. Inean sailors rarely if ever venture out into the deep water - afraid of the dangers that these Leviathan pose. After all, they are not only massive and strone, they are also incredibly territorial</p><p>As of the current time in Inea, no one has ever been able to make it past the borders that the Leviathan impose and return - so whether any of the thrill seekers who attempt it have actually made it... well, that secret is either with them on another land, or it died with them.</p>",
         image: "pics/eisak2.jpg",
         alt: "Man looking off of bridge.",
         tone: "b",
         reverse: true,
+    },
+    {
+        id: "wizard",
+        title: "Who is Qedjix the Wizard?",
+        body: "<p>Pronounced &quote;KEHD-jix&quot;, Qedjix the wizard was a strange anathema that lived around 300-500 years ago. The exact timeline is unclear, and a lot of the stories that remain of the man indicate that he lived for a very, very long time. Much longer than any normal human man should be able to live. Many times he shows up in stories as a sort of trickster god, causing mischief and problems for people who cross him, but otherwise not really engaging with most of the world politics of the time.</p><p>At this point, he's such a figure of legend that many anathema will have heard of him at some point, just because they'll be somewhat compared to him. What exactly happened to him? No one actually knows. Most of the stories say he just vanished one day - poof - and hasn't been seen or heard about in the centuries since.",
+        image: "pics/oldie.jpg",
+        alt: "Old woman looking at camera",
+        tone: "a",
     },
 ];
 
